@@ -1,0 +1,280 @@
+      <!-- Seção Hero / VSL (Vídeo de Vendas) -->
+      <section class="bg-gradient-light py-6 md:py-10 relative overflow-hidden">
+        <div class="absolute top-20 left-10 w-72 h-72 bg-primary/5 rounded-full blur-3xl animate-float"></div>
+        <div class="absolute bottom-20 right-10 w-96 h-96 bg-primary/5 rounded-full blur-3xl animate-float" style="animation-delay:2s"></div>
+        
+        <div class="container max-w-3xl relative z-10 px-4 mx-auto">
+          <div class="text-center animate-fade-up">
+            <h1 class="font-display text-2xl md:text-3xl lg:text-4xl font-bold leading-[1.15] mb-3 text-foreground">
+              +3.000 Artes para <span class="text-gradient-purple">Bottons e Ímãs</span> Prontas para Vender Muito
+            </h1>
+          </div>
+
+          <!-- Mockup -->
+          <div class="animate-fade-up-delay-1 mx-auto mt-6 px-4" style="max-width:500px">
+            <img src="https://i.ibb.co/0ptWWHpw/Chat-GPT-Image-30-de-jun-de-2026-02-00-24.png" alt="Mockup do Aplicativo" border="0" class="w-full h-auto rounded-2xl drop-shadow-2xl object-contain mx-auto" fetchpriority="high" decoding="sync">
+          </div>
+
+          <!-- Descrição & CTA do topo -->
+          <div class="animate-fade-up-delay-2 mt-2 text-center">
+            <p class="text-foreground font-bold text-base md:text-lg lg:text-xl leading-snug mb-4">
+              Tenha acesso a mais de 3.000 artes prontas e editáveis para bottons e ímãs de alta qualidade.
+            </p>
+            <button class="inline-flex items-center justify-center gap-2 rounded-xl font-bold ring-offset-background transition-all focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50 [&_svg]:pointer-events-none [&_svg]:size-4 [&_svg]:shrink-0 text-center bg-primary text-white shadow-green-lg hover:scale-[1.02] active:scale-[0.98] uppercase tracking-wide w-full sm:w-auto text-lg sm:text-xl md:text-2xl px-5 sm:px-8 md:px-12 py-6 md:py-7 animate-pulse-slow leading-tight scroll-trigger" data-target="oferta">
+              QUERO AS ARTES AGORA
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- Por que essas Artes vão transformar sua produção? -->
+      <section class="bg-section-light py-8 md:py-12">
+        <div class="container max-w-md mx-auto px-4">
+          <h2 class="font-display text-2xl md:text-3xl font-bold text-section-light-foreground text-center mb-8 leading-tight">
+            Por que essas Artes vão <span class="text-gradient-primary">transformar sua produção?</span>
+          </h2>
+          
+          <div class="space-y-3">
+            <!-- Tópico 1 -->
+            <div class="flex flex-col items-center text-center gap-2 bg-primary/10 border border-primary/30 rounded-xl p-4">
+              <div class="text-3xl leading-none" aria-hidden="true">🎨</div>
+              <div class="flex-1">
+                <p class="text-foreground font-bold text-sm md:text-base leading-tight">+3.000 Artes Prontas</p>
+                <p class="text-foreground/80 font-normal text-xs md:text-sm leading-snug mt-1.5">Uma biblioteca completa com milhares de artes organizadas por temas, prontas para produzir bottons e ímãs.</p>
+              </div>
+            </div>
+            <!-- Tópico 2 -->
+            <div class="flex flex-col items-center text-center gap-2 bg-primary/10 border border-primary/30 rounded-xl p-4">
+              <div class="text-3xl leading-none" aria-hidden="true">🖌️</div>
+              <div class="flex-1">
+                <p class="text-foreground font-bold text-sm md:text-base leading-tight">Artes Editáveis no Canva</p>
+                <p class="text-foreground/80 font-normal text-xs md:text-sm leading-snug mt-1.5">Personalize cores, textos e elementos de forma rápida e fácil, sem precisar ser designer.</p>
+              </div>
+            </div>
+            <!-- Tópico 3 -->
+            <div class="flex flex-col items-center text-center gap-2 bg-primary/10 border border-primary/30 rounded-xl p-4">
+              <div class="text-3xl leading-none" aria-hidden="true">⚡</div>
+              <div class="flex-1">
+                <p class="text-foreground font-bold text-sm md:text-base leading-tight">Prontas para Imprimir</p>
+                <p class="text-foreground/80 font-normal text-xs md:text-sm leading-snug mt-1.5">Arquivos em alta qualidade, organizados e preparados para você produzir imediatamente.</p>
+              </div>
+            </div>
+            <!-- Tópico 4 -->
+            <div class="flex flex-col items-center text-center gap-2 bg-primary/10 border border-primary/30 rounded-xl p-4">
+              <div class="text-3xl leading-none" aria-hidden="true">💰</div>
+              <div class="flex-1">
+                <p class="text-foreground font-bold text-sm md:text-base leading-tight">Economize Tempo e Venda Mais</p>
+                <p class="text-foreground/80 font-normal text-xs md:text-sm leading-snug mt-1.5">Pare de criar artes do zero. Tenha sempre novos modelos para atender pedidos e aumentar suas vendas.</p>
+              </div>
+            </div>
+            <!-- Tópico 5 -->
+            <div class="flex flex-col items-center text-center gap-2 bg-primary/10 border border-primary/30 rounded-xl p-4">
+              <div class="text-3xl leading-none" aria-hidden="true">🔥</div>
+              <div class="flex-1">
+                <p class="text-foreground font-bold text-sm md:text-base leading-tight">Temas que Mais Vendem</p>
+                <p class="text-foreground/80 font-normal text-xs md:text-sm leading-snug mt-1.5">Animes, filmes, séries, games, música, frases, profissões, pets, esportes e muito mais para atender todos os públicos.</p>
+              </div>
+            </div>
+            <!-- Tópico 6 -->
+            <div class="flex flex-col items-center text-center gap-2 bg-primary/10 border border-primary/30 rounded-xl p-4">
+              <div class="text-3xl leading-none" aria-hidden="true">📏</div>
+              <div class="flex-1">
+                <p class="text-foreground font-bold text-sm md:text-base leading-tight">Principais Tamanhos</p>
+                <p class="text-foreground/80 font-normal text-xs md:text-sm leading-snug mt-1.5">Artes organizadas nos tamanhos 3,2 cm, 3,8 cm, 4,4 cm e 5,8 cm, prontas para produzir sem ajustes.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Carrossel de Imagens -->
+      <section class="bg-background py-8 md:py-12">
+        <div class="container max-w-3xl px-4 mx-auto">
+          <div class="text-center mb-8">
+            <h2 class="font-display text-2xl md:text-3xl font-bold text-foreground leading-tight">
+              Algumas das artes que você vai <span class="text-gradient-primary">receber:</span>
+            </h2>
+          </div>
+          
+          <div class="carousel-container">
+            <div class="carousel-slides">
+              <div class="carousel-slide">
+                <img src="https://i.ibb.co/dwGSqPkY/Screenshot-2026-06-30-12-15-22-084-com-canva-editor-edit.webp" alt="Artes 1" loading="lazy" decoding="async">
+              </div>
+              <div class="carousel-slide">
+                <img src="https://i.ibb.co/My7JTh2b/Screenshot-2026-06-30-12-17-50-578-com-canva-editor-edit.webp" alt="Artes 2" loading="lazy" decoding="async">
+              </div>
+              <div class="carousel-slide">
+                <img src="https://i.ibb.co/gZwYwx1V/Screenshot-2026-06-30-12-13-20-238-com-canva-editor-edit.webp" alt="Artes 3" loading="lazy" decoding="async">
+              </div>
+              <div class="carousel-slide">
+                <img src="https://i.ibb.co/B5MRzSMD/Screenshot-2026-06-30-12-13-40-291-com-canva-editor-edit.webp" alt="Artes 4" loading="lazy" decoding="async">
+              </div>
+              <div class="carousel-slide">
+                <img src="https://i.ibb.co/5W6YqCSB/Screenshot-2026-06-30-12-13-55-476-com-canva-editor-edit.webp" alt="Artes 5" loading="lazy" decoding="async">
+              </div>
+              <div class="carousel-slide">
+                <img src="https://i.ibb.co/8LByvbnD/Screenshot-2026-06-30-12-14-08-230-com-canva-editor-edit.webp" alt="Artes 6" loading="lazy" decoding="async">
+              </div>
+              <div class="carousel-slide">
+                <img src="https://i.ibb.co/B2Vg9fx0/Screenshot-2026-06-30-12-14-23-058-com-canva-editor-edit.webp" alt="Artes 7" loading="lazy" decoding="async">
+              </div>
+              <div class="carousel-slide">
+                <img src="https://i.ibb.co/zTdXLvgw/Screenshot-2026-06-30-12-14-38-535-com-canva-editor-edit.webp" alt="Artes 8" loading="lazy" decoding="async">
+              </div>
+            </div>
+            
+            <button class="carousel-btn carousel-btn-left" aria-label="Anterior">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="m15 18-6-6 6-6"/></svg>
+            </button>
+            <button class="carousel-btn carousel-btn-right" aria-label="Próximo">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></svg>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <div id="incluso"></div>
+
+      <!-- Seção de Bônus Cards (Brindes) -->
+      <section class="bg-background py-8 md:py-12">
+        <div class="container max-w-3xl px-4 mx-auto">
+          <div class="text-center mb-6">
+            <span class="inline-flex items-center gap-1.5 text-xs md:text-sm font-bold uppercase px-4 py-2 rounded-lg mb-3 bg-primary text-white">
+              CONFIRA TUDO QUE ESTÁ INCLUSO
+            </span>
+            <h2 class="font-display md:text-3xl font-bold text-section-light-foreground text-2xl">
+              Adquira hoje e garanta esses <span class="text-gradient-purple">brindes exclusivos</span> 👇
+            </h2>
+          </div>
+
+          <div class="flex flex-col gap-4 max-w-sm mx-auto">
+            <!-- Item 1: Bônus 1 -->
+            <div class="group glass-card-elevated rounded-xl overflow-hidden hover:shadow-elevated transition-all duration-300">
+              <div class="px-4 pt-3 text-center">
+                <span class="inline-block text-[10px] md:text-xs font-bold uppercase tracking-wide px-2.5 py-1 rounded bg-primary text-white">BÔNUS 01</span>
+              </div>
+              <div class="px-4 pt-4 pb-2">
+                <h3 class="font-display font-bold text-foreground md:text-lg text-center leading-tight text-xl">50 Artes Cristãs</h3>
+              </div>
+              <div class="px-4 flex justify-center">
+                <div class="w-[56%] aspect-square bg-gradient-to-br from-primary/10 to-primary/5 border-2 border-primary/20 rounded-xl overflow-hidden flex items-center justify-center">
+                  <img src="https://i.ibb.co/G4H7WnYL/513ff908-eb98-4ecf-a397-c42cfb628db5.png" alt="Artes Cristãs" class="w-full h-full object-cover" border="0" loading="lazy" decoding="async">
+                </div>
+              </div>
+              <div class="px-4 pt-2">
+                <p class="text-muted-foreground text-sm text-center leading-snug">Artes temáticas cristãs e inspiracionais, perfeitas para eventos, retiros e presentes especiais.</p>
+              </div>
+              <div class="flex items-center justify-center gap-3 px-4 py-3">
+                <span class="text-lg font-bold text-destructive line-through opacity-70">De R$ 19,90</span>
+                <span class="inline-block bg-gradient-to-r from-cta to-cta/80 text-white text-sm font-bold uppercase px-4 py-1.5 rounded-lg">GRÁTIS</span>
+              </div>
+            </div>
+
+            <!-- Item 2: Bônus 2 -->
+            <div class="group glass-card-elevated rounded-xl overflow-hidden hover:shadow-elevated transition-all duration-300">
+              <div class="px-4 pt-3 text-center">
+                <span class="inline-block text-[10px] md:text-xs font-bold uppercase tracking-wide px-2.5 py-1 rounded bg-primary text-white">BÔNUS 02</span>
+              </div>
+              <div class="px-4 pt-4 pb-2">
+                <h3 class="font-display font-bold text-foreground md:text-lg text-center leading-tight text-xl">50 Artes Gamer</h3>
+              </div>
+              <div class="px-4 flex justify-center">
+                <div class="w-[56%] aspect-square bg-gradient-to-br from-primary/10 to-primary/5 border-2 border-primary/20 rounded-xl overflow-hidden flex items-center justify-center">
+                  <img src="https://i.ibb.co/NdHTHjJH/3c7e4827-8019-4d1b-b8aa-9e8dce4f9c97.png" alt="Artes Gamer" class="w-full h-full object-cover" border="0" loading="lazy" decoding="async">
+                </div>
+              </div>
+              <div class="px-4 pt-2">
+                <p class="text-muted-foreground text-sm text-center leading-snug">Uma seleção incrível de artes focadas no público gamer, incluindo jogos populares, frases e elementos geek.</p>
+              </div>
+              <div class="flex items-center justify-center gap-3 px-4 py-3">
+                <span class="text-lg font-bold text-destructive line-through opacity-70">De R$ 19,90</span>
+                <span class="inline-block bg-gradient-to-r from-cta to-cta/80 text-white text-sm font-bold uppercase px-4 py-1.5 rounded-lg">GRÁTIS</span>
+              </div>
+            </div>
+
+            <!-- Item 3: Bônus 3 -->
+            <div class="group glass-card-elevated rounded-xl overflow-hidden hover:shadow-elevated transition-all duration-300">
+              <div class="px-4 pt-3 text-center">
+                <span class="inline-block text-[10px] md:text-xs font-bold uppercase tracking-wide px-2.5 py-1 rounded bg-primary text-white">BÔNUS 03</span>
+              </div>
+              <div class="px-4 pt-4 pb-2">
+                <h3 class="font-display font-bold text-foreground md:text-lg text-center leading-tight text-xl">50 Artes Profissões</h3>
+              </div>
+              <div class="px-4 flex justify-center">
+                <div class="w-[56%] aspect-square bg-gradient-to-br from-primary/10 to-primary/5 border-2 border-primary/20 rounded-xl overflow-hidden flex items-center justify-center">
+                  <img src="https://i.ibb.co/d4Ffwgf6/6b4cbd1d-756b-4567-993d-0c080a5de590.png" alt="Artes Profissões" class="w-full h-full object-cover" border="0" loading="lazy" decoding="async">
+                </div>
+              </div>
+              <div class="px-4 pt-2">
+                <p class="text-muted-foreground text-sm text-center leading-snug">Coleção especial para diversas profissões e carreiras. Ótimas para lembranças corporativas e presentes de formatura.</p>
+              </div>
+              <div class="flex items-center justify-center gap-3 px-4 py-3">
+                <span class="text-lg font-bold text-destructive line-through opacity-70">De R$ 19,90</span>
+                <span class="inline-block bg-gradient-to-r from-cta to-cta/80 text-white text-sm font-bold uppercase px-4 py-1.5 rounded-lg">GRÁTIS</span>
+              </div>
+            </div>
+
+            <!-- Item 4: Bônus 4 -->
+            <div class="group glass-card-elevated rounded-xl overflow-hidden hover:shadow-elevated transition-all duration-300">
+              <div class="px-4 pt-3 text-center">
+                <span class="inline-block text-[10px] md:text-xs font-bold uppercase tracking-wide px-2.5 py-1 rounded bg-primary text-white">BÔNUS 04</span>
+              </div>
+              <div class="px-4 pt-4 pb-2">
+                <h3 class="font-display font-bold text-foreground md:text-lg text-center leading-tight text-xl">Como Criar Suas Próprias Artes com ChatGPT</h3>
+              </div>
+              <div class="px-4 flex justify-center">
+                <div class="w-[56%] aspect-square bg-gradient-to-br from-primary/10 to-primary/5 border-2 border-primary/20 rounded-xl overflow-hidden flex items-center justify-center">
+                  <img src="https://i.ibb.co/8nHNBDpk/1e8b1375-e49e-4a30-ae11-d00bc779b36b.png" alt="Como Criar Suas Próprias Artes com ChatGPT" class="w-full h-full object-cover" border="0" loading="lazy" decoding="async">
+                </div>
+              </div>
+              <div class="px-4 pt-2">
+                <p class="text-muted-foreground text-sm text-center leading-snug">Aprenda a usar a inteligência artificial para criar ideias incríveis e frases exclusivas para seus bottons e ímãs de forma rápida.</p>
+              </div>
+              <div class="flex items-center justify-center gap-3 px-4 py-3">
+                <span class="text-lg font-bold text-destructive line-through opacity-70">De R$ 19,90</span>
+                <span class="inline-block bg-gradient-to-r from-cta to-cta/80 text-white text-sm font-bold uppercase px-4 py-1.5 rounded-lg">GRÁTIS</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Lista Resumo da Oferta (Tudo que você leva hoje) -->
+      <section class="bg-section-light py-8 md:py-12">
+        <div class="container max-w-md px-4 mx-auto">
+          <div class="glass-card-elevated rounded-2xl p-5 md:p-6 animate-fade-up">
+            <h3 class="font-display text-lg md:text-xl font-bold text-center text-foreground mb-4">Tudo que você leva hoje:</h3>
+            <ul class="divide-y divide-border">
+              <li class="flex items-center justify-between py-2.5 text-sm">
+                <span class="text-foreground/90 font-medium pr-3">+3.000 Artes Prontas para Bottons e Ímãs</span>
+                <span class="text-destructive line-through font-bold whitespace-nowrap">R$ 49</span>
+              </li>
+              <li class="flex items-center justify-between py-2.5 text-sm">
+                <span class="text-foreground/90 font-medium pr-3">50 Artes Cristãs</span>
+                <span class="text-destructive line-through font-bold whitespace-nowrap">R$ 19,90</span>
+              </li>
+              <li class="flex items-center justify-between py-2.5 text-sm">
+                <span class="text-foreground/90 font-medium pr-3">50 Artes Gamer</span>
+                <span class="text-destructive line-through font-bold whitespace-nowrap">R$ 19,90</span>
+              </li>
+              <li class="flex items-center justify-between py-2.5 text-sm">
+                <span class="text-foreground/90 font-medium pr-3">50 Artes Profissões</span>
+                <span class="text-destructive line-through font-bold whitespace-nowrap">R$ 19,90</span>
+              </li>
+              <li class="flex items-center justify-between py-2.5 text-sm">
+                <span class="text-foreground/90 font-medium pr-3">Como Criar Suas Próprias Artes com ChatGPT</span>
+                <span class="text-destructive line-through font-bold whitespace-nowrap">R$ 19,90</span>
+              </li>
+            </ul>
+            <p class="text-center text-sm md:text-base font-bold text-foreground mt-5 leading-snug">
+              Tudo isso daria mais de <span class="text-primary">R$ 129</span>, porém somente hoje você paga muito menos.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <div class="w-full h-px bg-gradient-to-r from-transparent via-primary/30 to-transparent"></div>
+
+      <!-- Planos de Assinatura/Compra -->
+      <section class="py-8 md:py-12 bg-section-light px-4 relative" id="oferta">

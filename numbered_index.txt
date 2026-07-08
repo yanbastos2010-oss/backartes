@@ -1,0 +1,1149 @@
+     1	<!doctype html>
+     2	<html lang="pt-BR">
+     3	  <head>
+     4	    <meta charset="UTF-8" />
+     5	    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+     6	    <link rel="preload" as="image" href="https://i.ibb.co/0ptWWHpw/Chat-GPT-Image-30-de-jun-de-2026-02-00-24.png" fetchpriority="high">
+     7	    <link rel="dns-prefetch" href="https://i.ibb.co/">
+     8	    <link rel="preconnect" href="https://i.ibb.co" crossorigin>
+     9	    
+    10	    <title>+3.000 Artes para Bottons e Ímãs Prontas para Vender Muito</title>
+    11	    <meta name="description" content="Tenha acesso a mais de 3.000 artes prontas e editáveis para bottons e ímãs de alta qualidade.">
+    12	    
+    13	    <!-- CSS original do site (preservando toda a identidade visual original) -->
+    14	    <link rel="stylesheet" href="/src/index.css">
+    15	
+    16	    <!-- CSS customizado para aplicar a identidade azul #2563EB e estilos específicos -->
+    17	    <style>
+    18	      body { font-family: 'Poppins', sans-serif !important; }
+    19	      :root {
+    20	        --background: 210 40% 98% !important;
+    21	        --foreground: 222.2 84% 4.9% !important;
+    22	        --card: 0 0% 100% !important;
+    23	        --card-foreground: 222.2 84% 4.9% !important;
+    24	        --popover: 0 0% 100% !important;
+    25	        --popover-foreground: 222.2 84% 4.9% !important;
+    26	        --primary: 221.2 83.2% 53.3% !important; /* Azul #2563EB */
+    27	        --primary-foreground: 210 40% 98% !important;
+    28	        --secondary: 210 40% 96.1% !important;
+    29	        --secondary-foreground: 222.2 47.4% 11.2% !important;
+    30	        --muted: 210 40% 96.1% !important;
+    31	        --muted-foreground: 215.4 16.3% 46.9% !important;
+    32	        --accent: 221.2 83.2% 53.3% !important;
+    33	        --accent-foreground: 210 40% 98% !important;
+    34	        --destructive: 0 84.2% 60.2% !important;
+    35	        --destructive-foreground: 210 40% 98% !important;
+    36	        --success: 142.1 76.2% 36.3% !important;
+    37	        --success-foreground: 355.7 100% 97.3% !important;
+    38	        --border: 214.3 31.8% 91.4% !important;
+    39	        --radius: 0.75rem !important;
+    40	        --cta: 221.2 83.2% 53.3% !important;
+    41	        --cta-foreground: 210 40% 98% !important;
+    42	        --warning: 221.2 83.2% 53.3% !important;
+    43	        --warning-foreground: 210 40% 98% !important;
+    44	      }
+    45	      
+    46	      .bg-gradient-light {
+    47	        background: linear-gradient(180deg, #ffffff 0%, #eff6ff 100%) !important;
+    48	      }
+    49	      
+    50	      .bg-gradient-to-r.from-primary {
+    51	        background: linear-gradient(to right, #2563eb, #1d4ed8) !important;
+    52	      }
+    53	
+    54	      .text-gradient-purple, .text-gradient-primary {
+    55	        color: #2563eb !important;
+    56	      }
+    57	
+    58	      button[class*="bg-gradient-to-r"] {
+    59	        background: #2563eb !important;
+    60	        color: #ffffff !important;
+    61	      }
+    62	
+    63	      button[class*="bg-gradient-to-r"]:hover {
+    64	        background: #1d4ed8 !important;
+    65	      }
+    66	
+    67	      .shadow-elevated, .shadow-green-lg, .shadow-elegant, .shadow-elevated {
+    68	        box-shadow: 0 4px 15px rgba(37, 99, 235, 0.1) !important;
+    69	      }
+    70	
+    71	      .border-primary {
+    72	        border-color: #2563eb !important;
+    73	      }
+    74	
+    75	      .ring-primary\/20 {
+    76	        --tw-ring-color: rgb(37 99 246 / 0.2) !important;
+    77	      }
+    78	
+    79	      /* faq layout fix */
+    80	      .faq-chevron {
+    81	        transition: transform 0.2s ease-in-out;
+    82	      }
+    83	      .faq-item[data-state="open"] .faq-chevron {
+    84	        transform: rotate(180deg);
+    85	      }
+    86	
+    87	      .faq-content {
+    88	        max-height: 0;
+    89	        overflow: hidden;
+    90	        transition: max-height 0.2s ease-out;
+    91	      }
+    92	
+    93	      /* Carrossel Limpo (somente imagens e setas) */
+    94	      .carousel-container {
+    95	        position: relative;
+    96	        width: 100%;
+    97	        max-width: 520px;
+    98	        margin: 0 auto;
+    99	        overflow: hidden;
+   100	        border: none !important;
+   101	        background: transparent !important;
+   102	        box-shadow: none !important;
+   103	      }
+   104	      
+   105	      .carousel-slides {
+   106	        display: flex;
+   107	        transition: transform 0.3s ease-in-out;
+   108	      }
+   109	      
+   110	      .carousel-slide {
+   111	        min-width: 100%;
+   112	        display: flex;
+   113	        justify-content: center;
+   114	        align-items: center;
+   115	        background-color: transparent !important;
+   116	      }
+   117	      
+   118	      .carousel-slide img {
+   119	        width: 100%;
+   120	        height: auto;
+   121	        object-fit: contain;
+   122	        max-height: 520px;
+   123	        border-radius: 0 !important;
+   124	      }
+   125	      
+   126	      .carousel-btn {
+   127	        position: absolute;
+   128	        top: 50%;
+   129	        transform: translateY(-50%);
+   130	        background-color: #2563eb !important;
+   131	        color: #ffffff !important;
+   132	        border: none;
+   133	        width: 3rem;
+   134	        height: 3rem;
+   135	        border-radius: 50%;
+   136	        cursor: pointer;
+   137	        display: flex;
+   138	        align-items: center;
+   139	        justify-content: center;
+   140	        z-index: 10;
+   141	        transition: transform 0.2s, background-color 0.2s;
+   142	        box-shadow: 0 4px 10px rgba(37, 99, 235, 0.3) !important;
+   143	      }
+   144	      .carousel-btn svg {
+   145	        width: 24px;
+   146	        height: 24px;
+   147	        filter: none;
+   148	      }
+   149	      
+   150	      .carousel-btn:hover {
+   151	        background-color: #1d4ed8 !important;
+   152	        color: #ffffff !important;
+   153	        transform: translateY(-50%) scale(1.1);
+   154	      }
+   155	      
+   156	      .carousel-btn-left { left: 0.5rem; }
+   157	      .carousel-btn-right { right: 0.5rem; }
+   158	
+   159	      /* Ícones de check verdes sem borda */
+   160	      .check-green-bg {
+   161	        background-color: #22c55e !important;
+   162	        border: none !important;
+   163	      }
+   164	      .check-white-icon {
+   165	        color: #ffffff !important;
+   166	      }
+   167	    </style>
+   168	    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+   169	    <script>
+   170	      window.pixelId = "6a45968210708fd91a289ab9";
+   171	      var a = document.createElement("script");
+   172	      a.setAttribute("async", "");
+   173	      a.setAttribute("defer", "");
+   174	      a.setAttribute("src", "https://cdn.utmify.com.br/scripts/pixel/pixel.js");
+   175	      document.head.appendChild(a);
+   176	    </script>
+   177	    <script
+   178	      src="https://cdn.utmify.com.br/scripts/utms/latest.js"
+   179	      data-utmify-prevent-xcod-sck
+   180	      data-utmify-prevent-subids
+   181	      async
+   182	      defer
+   183	    ></script>
+   184	  </head>
+   185	
+   186	  <body>
+   187	    <!-- Barra Superior -->
+   188	    <div class="bg-black text-white py-2.5 px-4 shadow-lg sticky top-0 z-50">
+   189	      <div class="container max-w-4xl mx-auto text-center">
+   190	        <p class="font-bold text-xs sm:text-sm md:text-base leading-snug">
+   191	          ATENÇÃO: NÃO FECHE ESSA PÁGINA OU PERDERÁ O DESCONTO
+   192	        </p>
+   193	      </div>
+   194	    </div>
+   195	
+   196	    <main class="min-h-screen">
+   197	      
+   198	      <div class="pt-8 pb-4 bg-gradient-light relative z-10">
+   199	        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+   200	          <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full border border-red-200 bg-red-50 text-red-500 font-bold text-sm mb-6">
+   201	            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-triangle-alert w-4 h-4" aria-hidden="true">
+   202	              <path d="m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3"></path>
+   203	              <path d="M12 9v4"></path>
+   204	              <path d="M12 17h.01"></path>
+   205	            </svg>
+   206	            OFERTA EXCLUSIVA
+   207	          </div>
+   208	          <h2 class="text-4xl sm:text-5xl md:text-6xl font-extrabold mb-4 md:mb-6 text-slate-900 tracking-tight">Espera! Não vá embora ainda</h2>
+   209	          <p class="text-lg sm:text-xl text-slate-600 max-w-2xl mx-auto leading-tight">Antes de sair, liberamos uma oferta única do nosso pacote completo com desconto exclusivo. Mas é só agora!</p>
+   210	        </div>
+   211	      </div>
+   212	
+   213	      <!-- Seção Hero / VSL (Vídeo de Vendas) -->
+   214	      <section class="bg-gradient-light py-6 md:py-10 relative overflow-hidden">
+   215	        <div class="absolute top-20 left-10 w-72 h-72 bg-primary/5 rounded-full blur-3xl animate-float"></div>
+   216	        <div class="absolute bottom-20 right-10 w-96 h-96 bg-primary/5 rounded-full blur-3xl animate-float" style="animation-delay:2s"></div>
+   217	        
+   218	        <div class="container max-w-3xl relative z-10 px-4 mx-auto">
+   219	          <div class="text-center animate-fade-up">
+   220	            <h1 class="font-display text-2xl md:text-3xl lg:text-4xl font-bold leading-[1.15] mb-3 text-foreground">
+   221	              +3.000 Artes para <span class="text-gradient-purple">Bottons e Ímãs</span> Prontas para Vender Muito
+   222	            </h1>
+   223	          </div>
+   224	
+   225	          <!-- Mockup -->
+   226	          <div class="animate-fade-up-delay-1 mx-auto mt-6 px-4" style="max-width:500px">
+   227	            <img src="https://i.ibb.co/0ptWWHpw/Chat-GPT-Image-30-de-jun-de-2026-02-00-24.png" alt="Mockup do Aplicativo" border="0" class="w-full h-auto rounded-2xl drop-shadow-2xl object-contain mx-auto" fetchpriority="high" decoding="sync">
+   228	          </div>
+   229	
+   230	          <!-- Descrição & CTA do topo -->
+   231	          <div class="animate-fade-up-delay-2 mt-2 text-center">
+   232	            <p class="text-foreground font-bold text-base md:text-lg lg:text-xl leading-snug mb-4">
+   233	              Tenha acesso a mais de 3.000 artes prontas e editáveis para bottons e ímãs de alta qualidade.
+   234	            </p>
+   235	            <button class="inline-flex items-center justify-center gap-2 rounded-xl font-bold ring-offset-background transition-all focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50 [&_svg]:pointer-events-none [&_svg]:size-4 [&_svg]:shrink-0 text-center bg-primary text-white shadow-green-lg hover:scale-[1.02] active:scale-[0.98] uppercase tracking-wide w-full sm:w-auto text-lg sm:text-xl md:text-2xl px-5 sm:px-8 md:px-12 py-6 md:py-7 animate-pulse-slow leading-tight scroll-trigger" data-target="oferta">
+   236	              QUERO AS ARTES AGORA
+   237	            </button>
+   238	          </div>
+   239	        </div>
+   240	      </section>
+   241	
+   242	      <!-- Por que essas Artes vão transformar sua produção? -->
+   243	      <section class="bg-section-light py-8 md:py-12">
+   244	        <div class="container max-w-md mx-auto px-4">
+   245	          <h2 class="font-display text-2xl md:text-3xl font-bold text-section-light-foreground text-center mb-8 leading-tight">
+   246	            Por que essas Artes vão <span class="text-gradient-primary">transformar sua produção?</span>
+   247	          </h2>
+   248	          
+   249	          <div class="space-y-3">
+   250	            <!-- Tópico 1 -->
+   251	            <div class="flex flex-col items-center text-center gap-2 bg-primary/10 border border-primary/30 rounded-xl p-4">
+   252	              <div class="text-3xl leading-none" aria-hidden="true">🎨</div>
+   253	              <div class="flex-1">
+   254	                <p class="text-foreground font-bold text-sm md:text-base leading-tight">+3.000 Artes Prontas</p>
+   255	                <p class="text-foreground/80 font-normal text-xs md:text-sm leading-snug mt-1.5">Uma biblioteca completa com milhares de artes organizadas por temas, prontas para produzir bottons e ímãs.</p>
+   256	              </div>
+   257	            </div>
+   258	            <!-- Tópico 2 -->
+   259	            <div class="flex flex-col items-center text-center gap-2 bg-primary/10 border border-primary/30 rounded-xl p-4">
+   260	              <div class="text-3xl leading-none" aria-hidden="true">🖌️</div>
+   261	              <div class="flex-1">
+   262	                <p class="text-foreground font-bold text-sm md:text-base leading-tight">Artes Editáveis no Canva</p>
+   263	                <p class="text-foreground/80 font-normal text-xs md:text-sm leading-snug mt-1.5">Personalize cores, textos e elementos de forma rápida e fácil, sem precisar ser designer.</p>
+   264	              </div>
+   265	            </div>
+   266	            <!-- Tópico 3 -->
+   267	            <div class="flex flex-col items-center text-center gap-2 bg-primary/10 border border-primary/30 rounded-xl p-4">
+   268	              <div class="text-3xl leading-none" aria-hidden="true">⚡</div>
+   269	              <div class="flex-1">
+   270	                <p class="text-foreground font-bold text-sm md:text-base leading-tight">Prontas para Imprimir</p>
+   271	                <p class="text-foreground/80 font-normal text-xs md:text-sm leading-snug mt-1.5">Arquivos em alta qualidade, organizados e preparados para você produzir imediatamente.</p>
+   272	              </div>
+   273	            </div>
+   274	            <!-- Tópico 4 -->
+   275	            <div class="flex flex-col items-center text-center gap-2 bg-primary/10 border border-primary/30 rounded-xl p-4">
+   276	              <div class="text-3xl leading-none" aria-hidden="true">💰</div>
+   277	              <div class="flex-1">
+   278	                <p class="text-foreground font-bold text-sm md:text-base leading-tight">Economize Tempo e Venda Mais</p>
+   279	                <p class="text-foreground/80 font-normal text-xs md:text-sm leading-snug mt-1.5">Pare de criar artes do zero. Tenha sempre novos modelos para atender pedidos e aumentar suas vendas.</p>
+   280	              </div>
+   281	            </div>
+   282	            <!-- Tópico 5 -->
+   283	            <div class="flex flex-col items-center text-center gap-2 bg-primary/10 border border-primary/30 rounded-xl p-4">
+   284	              <div class="text-3xl leading-none" aria-hidden="true">🔥</div>
+   285	              <div class="flex-1">
+   286	                <p class="text-foreground font-bold text-sm md:text-base leading-tight">Temas que Mais Vendem</p>
+   287	                <p class="text-foreground/80 font-normal text-xs md:text-sm leading-snug mt-1.5">Animes, filmes, séries, games, música, frases, profissões, pets, esportes e muito mais para atender todos os públicos.</p>
+   288	              </div>
+   289	            </div>
+   290	            <!-- Tópico 6 -->
+   291	            <div class="flex flex-col items-center text-center gap-2 bg-primary/10 border border-primary/30 rounded-xl p-4">
+   292	              <div class="text-3xl leading-none" aria-hidden="true">📏</div>
+   293	              <div class="flex-1">
+   294	                <p class="text-foreground font-bold text-sm md:text-base leading-tight">Principais Tamanhos</p>
+   295	                <p class="text-foreground/80 font-normal text-xs md:text-sm leading-snug mt-1.5">Artes organizadas nos tamanhos 3,2 cm, 3,8 cm, 4,4 cm e 5,8 cm, prontas para produzir sem ajustes.</p>
+   296	              </div>
+   297	            </div>
+   298	          </div>
+   299	        </div>
+   300	      </section>
+   301	
+   302	      <!-- Carrossel de Imagens -->
+   303	      <section class="bg-background py-8 md:py-12">
+   304	        <div class="container max-w-3xl px-4 mx-auto">
+   305	          <div class="text-center mb-8">
+   306	            <h2 class="font-display text-2xl md:text-3xl font-bold text-foreground leading-tight">
+   307	              Algumas das artes que você vai <span class="text-gradient-primary">receber:</span>
+   308	            </h2>
+   309	          </div>
+   310	          
+   311	          <div class="carousel-container">
+   312	            <div class="carousel-slides">
+   313	              <div class="carousel-slide">
+   314	                <img src="https://i.ibb.co/dwGSqPkY/Screenshot-2026-06-30-12-15-22-084-com-canva-editor-edit.webp" alt="Artes 1" loading="lazy" decoding="async">
+   315	              </div>
+   316	              <div class="carousel-slide">
+   317	                <img src="https://i.ibb.co/My7JTh2b/Screenshot-2026-06-30-12-17-50-578-com-canva-editor-edit.webp" alt="Artes 2" loading="lazy" decoding="async">
+   318	              </div>
+   319	              <div class="carousel-slide">
+   320	                <img src="https://i.ibb.co/gZwYwx1V/Screenshot-2026-06-30-12-13-20-238-com-canva-editor-edit.webp" alt="Artes 3" loading="lazy" decoding="async">
+   321	              </div>
+   322	              <div class="carousel-slide">
+   323	                <img src="https://i.ibb.co/B5MRzSMD/Screenshot-2026-06-30-12-13-40-291-com-canva-editor-edit.webp" alt="Artes 4" loading="lazy" decoding="async">
+   324	              </div>
+   325	              <div class="carousel-slide">
+   326	                <img src="https://i.ibb.co/5W6YqCSB/Screenshot-2026-06-30-12-13-55-476-com-canva-editor-edit.webp" alt="Artes 5" loading="lazy" decoding="async">
+   327	              </div>
+   328	              <div class="carousel-slide">
+   329	                <img src="https://i.ibb.co/8LByvbnD/Screenshot-2026-06-30-12-14-08-230-com-canva-editor-edit.webp" alt="Artes 6" loading="lazy" decoding="async">
+   330	              </div>
+   331	              <div class="carousel-slide">
+   332	                <img src="https://i.ibb.co/B2Vg9fx0/Screenshot-2026-06-30-12-14-23-058-com-canva-editor-edit.webp" alt="Artes 7" loading="lazy" decoding="async">
+   333	              </div>
+   334	              <div class="carousel-slide">
+   335	                <img src="https://i.ibb.co/zTdXLvgw/Screenshot-2026-06-30-12-14-38-535-com-canva-editor-edit.webp" alt="Artes 8" loading="lazy" decoding="async">
+   336	              </div>
+   337	            </div>
+   338	            
+   339	            <button class="carousel-btn carousel-btn-left" aria-label="Anterior">
+   340	              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="m15 18-6-6 6-6"/></svg>
+   341	            </button>
+   342	            <button class="carousel-btn carousel-btn-right" aria-label="Próximo">
+   343	              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></svg>
+   344	            </button>
+   345	          </div>
+   346	        </div>
+   347	      </section>
+   348	
+   349	      <div id="incluso"></div>
+   350	
+   351	      <!-- Seção de Bônus Cards (Brindes) -->
+   352	      <section class="bg-background py-8 md:py-12">
+   353	        <div class="container max-w-3xl px-4 mx-auto">
+   354	          <div class="text-center mb-6">
+   355	            <span class="inline-flex items-center gap-1.5 text-xs md:text-sm font-bold uppercase px-4 py-2 rounded-lg mb-3 bg-primary text-white">
+   356	              CONFIRA TUDO QUE ESTÁ INCLUSO
+   357	            </span>
+   358	            <h2 class="font-display md:text-3xl font-bold text-section-light-foreground text-2xl">
+   359	              Adquira hoje e garanta esses <span class="text-gradient-purple">brindes exclusivos</span> 👇
+   360	            </h2>
+   361	          </div>
+   362	
+   363	          <div class="flex flex-col gap-4 max-w-sm mx-auto">
+   364	            <!-- Item 1: Bônus 1 -->
+   365	            <div class="group glass-card-elevated rounded-xl overflow-hidden hover:shadow-elevated transition-all duration-300">
+   366	              <div class="px-4 pt-3 text-center">
+   367	                <span class="inline-block text-[10px] md:text-xs font-bold uppercase tracking-wide px-2.5 py-1 rounded bg-primary text-white">BÔNUS 01</span>
+   368	              </div>
+   369	              <div class="px-4 pt-4 pb-2">
+   370	                <h3 class="font-display font-bold text-foreground md:text-lg text-center leading-tight text-xl">50 Artes Cristãs</h3>
+   371	              </div>
+   372	              <div class="px-4 flex justify-center">
+   373	                <div class="w-[56%] aspect-square bg-gradient-to-br from-primary/10 to-primary/5 border-2 border-primary/20 rounded-xl overflow-hidden flex items-center justify-center">
+   374	                  <img src="https://i.ibb.co/G4H7WnYL/513ff908-eb98-4ecf-a397-c42cfb628db5.png" alt="Artes Cristãs" class="w-full h-full object-cover" border="0" loading="lazy" decoding="async">
+   375	                </div>
+   376	              </div>
+   377	              <div class="px-4 pt-2">
+   378	                <p class="text-muted-foreground text-sm text-center leading-snug">Artes temáticas cristãs e inspiracionais, perfeitas para eventos, retiros e presentes especiais.</p>
+   379	              </div>
+   380	              <div class="flex items-center justify-center gap-3 px-4 py-3">
+   381	                <span class="text-lg font-bold text-destructive line-through opacity-70">De R$ 19,90</span>
+   382	                <span class="inline-block bg-gradient-to-r from-cta to-cta/80 text-white text-sm font-bold uppercase px-4 py-1.5 rounded-lg">GRÁTIS</span>
+   383	              </div>
+   384	            </div>
+   385	
+   386	            <!-- Item 2: Bônus 2 -->
+   387	            <div class="group glass-card-elevated rounded-xl overflow-hidden hover:shadow-elevated transition-all duration-300">
+   388	              <div class="px-4 pt-3 text-center">
+   389	                <span class="inline-block text-[10px] md:text-xs font-bold uppercase tracking-wide px-2.5 py-1 rounded bg-primary text-white">BÔNUS 02</span>
+   390	              </div>
+   391	              <div class="px-4 pt-4 pb-2">
+   392	                <h3 class="font-display font-bold text-foreground md:text-lg text-center leading-tight text-xl">50 Artes Gamer</h3>
+   393	              </div>
+   394	              <div class="px-4 flex justify-center">
+   395	                <div class="w-[56%] aspect-square bg-gradient-to-br from-primary/10 to-primary/5 border-2 border-primary/20 rounded-xl overflow-hidden flex items-center justify-center">
+   396	                  <img src="https://i.ibb.co/NdHTHjJH/3c7e4827-8019-4d1b-b8aa-9e8dce4f9c97.png" alt="Artes Gamer" class="w-full h-full object-cover" border="0" loading="lazy" decoding="async">
+   397	                </div>
+   398	              </div>
+   399	              <div class="px-4 pt-2">
+   400	                <p class="text-muted-foreground text-sm text-center leading-snug">Uma seleção incrível de artes focadas no público gamer, incluindo jogos populares, frases e elementos geek.</p>
+   401	              </div>
+   402	              <div class="flex items-center justify-center gap-3 px-4 py-3">
+   403	                <span class="text-lg font-bold text-destructive line-through opacity-70">De R$ 19,90</span>
+   404	                <span class="inline-block bg-gradient-to-r from-cta to-cta/80 text-white text-sm font-bold uppercase px-4 py-1.5 rounded-lg">GRÁTIS</span>
+   405	              </div>
+   406	            </div>
+   407	
+   408	            <!-- Item 3: Bônus 3 -->
+   409	            <div class="group glass-card-elevated rounded-xl overflow-hidden hover:shadow-elevated transition-all duration-300">
+   410	              <div class="px-4 pt-3 text-center">
+   411	                <span class="inline-block text-[10px] md:text-xs font-bold uppercase tracking-wide px-2.5 py-1 rounded bg-primary text-white">BÔNUS 03</span>
+   412	              </div>
+   413	              <div class="px-4 pt-4 pb-2">
+   414	                <h3 class="font-display font-bold text-foreground md:text-lg text-center leading-tight text-xl">50 Artes Profissões</h3>
+   415	              </div>
+   416	              <div class="px-4 flex justify-center">
+   417	                <div class="w-[56%] aspect-square bg-gradient-to-br from-primary/10 to-primary/5 border-2 border-primary/20 rounded-xl overflow-hidden flex items-center justify-center">
+   418	                  <img src="https://i.ibb.co/d4Ffwgf6/6b4cbd1d-756b-4567-993d-0c080a5de590.png" alt="Artes Profissões" class="w-full h-full object-cover" border="0" loading="lazy" decoding="async">
+   419	                </div>
+   420	              </div>
+   421	              <div class="px-4 pt-2">
+   422	                <p class="text-muted-foreground text-sm text-center leading-snug">Coleção especial para diversas profissões e carreiras. Ótimas para lembranças corporativas e presentes de formatura.</p>
+   423	              </div>
+   424	              <div class="flex items-center justify-center gap-3 px-4 py-3">
+   425	                <span class="text-lg font-bold text-destructive line-through opacity-70">De R$ 19,90</span>
+   426	                <span class="inline-block bg-gradient-to-r from-cta to-cta/80 text-white text-sm font-bold uppercase px-4 py-1.5 rounded-lg">GRÁTIS</span>
+   427	              </div>
+   428	            </div>
+   429	
+   430	            <!-- Item 4: Bônus 4 -->
+   431	            <div class="group glass-card-elevated rounded-xl overflow-hidden hover:shadow-elevated transition-all duration-300">
+   432	              <div class="px-4 pt-3 text-center">
+   433	                <span class="inline-block text-[10px] md:text-xs font-bold uppercase tracking-wide px-2.5 py-1 rounded bg-primary text-white">BÔNUS 04</span>
+   434	              </div>
+   435	              <div class="px-4 pt-4 pb-2">
+   436	                <h3 class="font-display font-bold text-foreground md:text-lg text-center leading-tight text-xl">Como Criar Suas Próprias Artes com ChatGPT</h3>
+   437	              </div>
+   438	              <div class="px-4 flex justify-center">
+   439	                <div class="w-[56%] aspect-square bg-gradient-to-br from-primary/10 to-primary/5 border-2 border-primary/20 rounded-xl overflow-hidden flex items-center justify-center">
+   440	                  <img src="https://i.ibb.co/8nHNBDpk/1e8b1375-e49e-4a30-ae11-d00bc779b36b.png" alt="Como Criar Suas Próprias Artes com ChatGPT" class="w-full h-full object-cover" border="0" loading="lazy" decoding="async">
+   441	                </div>
+   442	              </div>
+   443	              <div class="px-4 pt-2">
+   444	                <p class="text-muted-foreground text-sm text-center leading-snug">Aprenda a usar a inteligência artificial para criar ideias incríveis e frases exclusivas para seus bottons e ímãs de forma rápida.</p>
+   445	              </div>
+   446	              <div class="flex items-center justify-center gap-3 px-4 py-3">
+   447	                <span class="text-lg font-bold text-destructive line-through opacity-70">De R$ 19,90</span>
+   448	                <span class="inline-block bg-gradient-to-r from-cta to-cta/80 text-white text-sm font-bold uppercase px-4 py-1.5 rounded-lg">GRÁTIS</span>
+   449	              </div>
+   450	            </div>
+   451	          </div>
+   452	        </div>
+   453	      </section>
+   454	
+   455	      <!-- Lista Resumo da Oferta (Tudo que você leva hoje) -->
+   456	      <section class="bg-section-light py-8 md:py-12">
+   457	        <div class="container max-w-md px-4 mx-auto">
+   458	          <div class="glass-card-elevated rounded-2xl p-5 md:p-6 animate-fade-up">
+   459	            <h3 class="font-display text-lg md:text-xl font-bold text-center text-foreground mb-4">Tudo que você leva hoje:</h3>
+   460	            <ul class="divide-y divide-border">
+   461	              <li class="flex items-center justify-between py-2.5 text-sm">
+   462	                <span class="text-foreground/90 font-medium pr-3">+3.000 Artes Prontas para Bottons e Ímãs</span>
+   463	                <span class="text-destructive line-through font-bold whitespace-nowrap">R$ 49</span>
+   464	              </li>
+   465	              <li class="flex items-center justify-between py-2.5 text-sm">
+   466	                <span class="text-foreground/90 font-medium pr-3">50 Artes Cristãs</span>
+   467	                <span class="text-destructive line-through font-bold whitespace-nowrap">R$ 19,90</span>
+   468	              </li>
+   469	              <li class="flex items-center justify-between py-2.5 text-sm">
+   470	                <span class="text-foreground/90 font-medium pr-3">50 Artes Gamer</span>
+   471	                <span class="text-destructive line-through font-bold whitespace-nowrap">R$ 19,90</span>
+   472	              </li>
+   473	              <li class="flex items-center justify-between py-2.5 text-sm">
+   474	                <span class="text-foreground/90 font-medium pr-3">50 Artes Profissões</span>
+   475	                <span class="text-destructive line-through font-bold whitespace-nowrap">R$ 19,90</span>
+   476	              </li>
+   477	              <li class="flex items-center justify-between py-2.5 text-sm">
+   478	                <span class="text-foreground/90 font-medium pr-3">Como Criar Suas Próprias Artes com ChatGPT</span>
+   479	                <span class="text-destructive line-through font-bold whitespace-nowrap">R$ 19,90</span>
+   480	              </li>
+   481	            </ul>
+   482	            <p class="text-center text-sm md:text-base font-bold text-foreground mt-5 leading-snug">
+   483	              Tudo isso daria mais de <span class="text-primary">R$ 129</span>, porém somente hoje você paga muito menos.
+   484	            </p>
+   485	          </div>
+   486	        </div>
+   487	      </section>
+   488	
+   489	      <div class="w-full h-px bg-gradient-to-r from-transparent via-primary/30 to-transparent"></div>
+   490	
+   491	      <!-- Planos de Assinatura/Compra -->
+   492	      <section class="py-8 md:py-12 bg-section-light px-4 relative" id="oferta">
+   493	        <div class="container max-w-3xl mx-auto">
+   494	          <h2 class="font-display text-2xl md:text-4xl font-bold text-center mb-3 text-foreground">
+   495	            Escolha seu plano <span class="text-gradient-primary">👇</span>
+   496	          </h2>
+   497	          
+   498	          <!-- Timer Regressivo -->
+   499	          <div class="flex justify-center mb-6">
+   500	            <span class="glass-card bg-destructive/5 text-destructive border-destructive/20 px-4 py-2 rounded-xl text-xs font-bold inline-flex items-center gap-2">
+   501	              <svg class="w-3 h-3" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+   502	              Oferta acaba em:
+   503	              <span class="bg-destructive text-white px-1.5 py-0.5 rounded font-bold" id="countdown-display">07:00</span>
+   504	            </span>
+   505	          </div>
+   506	
+   507	          <div class="grid grid-cols-1 md:grid-cols-2 gap-4 max-w-2xl mx-auto">
+   508	            <!-- Plano 1: Básico -->
+   509	            <div class="relative rounded-2xl p-5 md:p-6 w-full glass-card border border-border">
+   510	              <div class="text-center mb-4 pt-1">
+   511	                <h3 class="font-display text-base md:text-lg font-bold mb-1 text-foreground">Plano Básico — Só as Artes</h3>
+   512	                <p class="text-muted-foreground text-xs">Acesso essencial para começar</p>
+   513	              </div>
+   514	              
+   515	              <div class="text-center mb-4">
+   516	                <p class="text-destructive line-through text-xs font-bold">De R$ 49</p>
+   517	                <p class="text-muted-foreground text-xs mb-0.5">Por apenas</p>
+   518	                <div class="flex items-baseline justify-center gap-0.5">
+   519	                  <span class="text-muted-foreground text-lg">R$</span>
+   520	                  <span class="font-display font-bold text-foreground text-4xl md:text-5xl">10</span>
+   521	                  
+   522	                </div>
+   523	                <p class="text-muted-foreground text-[10px] mt-1">pagamento único</p>
+   524	              </div>
+   525	
+   526	              <div class="space-y-2 mb-4">
+   527	                <div class="flex items-center gap-3 mt-3">
+   528	                  <div class="w-5 h-5 rounded-full flex items-center justify-center flex-shrink-0 check-green-bg" style="background-color: #22c55e; border: none;">
+   529	                    <svg class="w-3 h-3" style="color: #ffffff;" stroke-width="3.5" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>
+   530	                  </div>
+   531	                  <span class="text-sm font-bold text-foreground">+3.000 Artes Prontas para Bottons e Imãs</span>
+   532	                </div>
+   533	
+   534	                <div class="flex items-center gap-3 mt-3">
+   535	                  <div class="w-5 h-5 rounded-full flex items-center justify-center flex-shrink-0 check-green-bg" style="background-color: #22c55e; border: none;">
+   536	                    <svg class="w-3 h-3" style="color: #ffffff;" stroke-width="3.5" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>
+   537	                  </div>
+   538	                  <span class="text-sm font-bold text-foreground">Acesso Digital e Vítalicio</span>
+   539	                </div>
+   540	
+   541	                <div class="flex items-center gap-3 mt-3">
+   542	                  <div class="w-5 h-5 rounded-full flex items-center justify-center flex-shrink-0 check-green-bg" style="background-color: #22c55e; border: none;">
+   543	                    <svg class="w-3 h-3" style="color: #ffffff;" stroke-width="3.5" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>
+   544	                  </div>
+   545	                  <span class="text-sm font-bold text-foreground">Garantia de 30 dias</span>
+   546	                </div>
+   547	
+   548	                <div class="flex items-center gap-3 mt-2">
+   549	                  <div class="w-5 h-5 rounded-full flex items-center justify-center flex-shrink-0 bg-destructive">
+   550	                    <svg class="w-3 h-3 text-white" stroke-width="3.5" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
+   551	                  </div>
+   552	                  <span class="text-sm font-bold text-destructive">Sem Bônus Exclusivos</span>
+   553	                </div>
+   554	
+   555	                <div class="flex items-center gap-3 mt-2">
+   556	                  <div class="w-5 h-5 rounded-full flex items-center justify-center flex-shrink-0 bg-destructive">
+   557	                    <svg class="w-3 h-3 text-white" stroke-width="3.5" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
+   558	                  </div>
+   559	                  <span class="text-sm font-bold text-destructive">Sem Atualizações Mensais</span>
+   560	                </div>
+   561	              </div>
+   562	
+   563	              <button class="w-full text-sm md:text-base py-5 md:py-6 rounded-xl font-bold border-2 border-primary text-primary bg-transparent hover:bg-primary hover:text-white transition-all" id="basic-plan-btn">
+   564	                QUERO O PLANO BÁSICO
+   565	              </button>
+   566	
+   567	              <div class="flex items-center justify-center gap-1.5 mt-2 text-muted-foreground">
+   568	                <svg class="w-3 h-3" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="18" height="11" x="3" y="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+   569	                <span class="text-[10px]">Ambiente 100% seguro</span>
+   570	              </div>
+   571	            </div>
+   572	
+   573	            <!-- Plano 2: Completo -->
+   574	            <div class="relative rounded-2xl p-5 md:p-6 w-full glass-card-elevated border-2 border-primary shadow-elevated md:scale-[1.05] ring-2 ring-primary/20 animate-border-glow" style="animation-delay:0.1s">
+   575	              <div class="absolute -top-3 left-1/2 -translate-x-1/2">
+   576	                <span class="bg-primary text-white px-4 py-1 rounded-lg text-[10px] font-bold uppercase flex items-center gap-1 whitespace-nowrap shadow-elevated">
+   577	                  <svg class="w-3 h-3 fill-current" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z"/></svg>
+   578	                  MAIS ESCOLHIDO
+   579	                </span>
+   580	              </div>
+   581	
+   582	              <div class="text-center mb-4 pt-1">
+   583	                <h3 class="font-display text-base md:text-lg font-bold mb-1 text-primary">Pacote Completo + Todos os Bônus</h3>
+   584	                <p class="text-muted-foreground text-sm font-bold">Artes + 4 bônus exclusivos</p>
+   585	              </div>
+   586	
+   587	              <div class="text-center mb-4">
+   588	                <p class="text-destructive line-through text-xs font-bold">De R$ 129</p>
+   589	                <p class="text-muted-foreground text-xs mb-0.5">Por apenas</p>
+   590	                <div class="flex items-baseline justify-center gap-0.5">
+   591	                  <span class="text-muted-foreground text-lg">R$</span>
+   592	                  <span class="font-display font-bold text-primary text-6xl md:text-7xl">27</span>
+   593	                  
+   594	                </div>
+   595	                <p class="text-muted-foreground text-[10px] mt-1">pagamento único</p>
+   596	              </div>
+   597	
+   598	              <div class="space-y-2 mb-4">
+   599	                <div class="flex items-center gap-3 mt-3">
+   600	                  <div class="w-5 h-5 rounded-full flex items-center justify-center flex-shrink-0 check-green-bg" style="background-color: #22c55e; border: none;">
+   601	                    <svg class="w-3 h-3" style="color: #ffffff;" stroke-width="3.5" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>
+   602	                  </div>
+   603	                  <span class="text-sm font-bold text-foreground">+3.000 Artes Prontas para Bottons e Imãs</span>
+   604	                </div>
+   605	
+   606	                <div class="flex items-center gap-3 mt-3">
+   607	                  <div class="w-5 h-5 rounded-full flex items-center justify-center flex-shrink-0 check-green-bg" style="background-color: #22c55e; border: none;">
+   608	                    <svg class="w-3 h-3" style="color: #ffffff;" stroke-width="3.5" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>
+   609	                  </div>
+   610	                  <span class="text-sm font-bold text-foreground">Acesso Digital e Vítalicio</span>
+   611	                </div>
+   612	
+   613	                <div class="flex items-center gap-3 mt-3">
+   614	                  <div class="w-5 h-5 rounded-full flex items-center justify-center flex-shrink-0 check-green-bg" style="background-color: #22c55e; border: none;">
+   615	                    <svg class="w-3 h-3" style="color: #ffffff;" stroke-width="3.5" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>
+   616	                  </div>
+   617	                  <span class="text-sm font-bold text-foreground">Garantia de 30 dias</span>
+   618	                </div>
+   619	
+   620	                <div class="flex items-center gap-3 mt-3">
+   621	                  <div class="w-5 h-5 rounded-full flex items-center justify-center flex-shrink-0 check-green-bg" style="background-color: #22c55e; border: none;">
+   622	                    <svg class="w-3 h-3" style="color: #ffffff;" stroke-width="3.5" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>
+   623	                  </div>
+   624	                  <span class="text-sm font-bold text-foreground">Atualizações Mensais</span>
+   625	                </div>
+   626	
+   627	                <div class="flex items-center gap-3 mt-3">
+   628	                  <div class="w-5 h-5 rounded-full flex items-center justify-center flex-shrink-0 check-green-bg" style="background-color: #22c55e; border: none;">
+   629	                    <svg class="w-3 h-3" style="color: #ffffff;" stroke-width="3.5" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>
+   630	                  </div>
+   631	                  <span class="text-sm font-bold text-foreground">Suporte Prioritário</span>
+   632	                </div>
+   633	
+   634	                <!-- Bônus Lista com Ícones Azuis -->
+   635	                <div class="flex items-center gap-3 mt-4 mb-2">
+   636	                  <div class="w-5 h-5 rounded-full flex items-center justify-center flex-shrink-0 bg-primary">
+   637	                    <svg class="w-3 h-3 text-white" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="8" width="18" height="4" rx="1"/><path d="M12 8v13"/><path d="M19 12v7a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2v-7"/><path d="M7.5 8a2.5 2.5 0 0 1 0-5A4.8 8 0 0 1 12 8a4.8 8 0 0 1 4.5-5 2.5 2.5 0 0 1 0 5"/></svg>
+   638	                  </div>
+   639	                  <span class="text-sm font-bold text-primary">Bônus: 50 Artes Cristãs</span>
+   640	                </div>
+   641	
+   642	                <div class="flex items-center gap-3 mt-4 mb-2">
+   643	                  <div class="w-5 h-5 rounded-full flex items-center justify-center flex-shrink-0 bg-primary">
+   644	                    <svg class="w-3 h-3 text-white" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="8" width="18" height="4" rx="1"/><path d="M12 8v13"/><path d="M19 12v7a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2v-7"/><path d="M7.5 8a2.5 2.5 0 0 1 0-5A4.8 8 0 0 1 12 8a4.8 8 0 0 1 4.5-5 2.5 2.5 0 0 1 0 5"/></svg>
+   645	                  </div>
+   646	                  <span class="text-sm font-bold text-primary">Bônus: 50 Artes Gamer</span>
+   647	                </div>
+   648	
+   649	                <div class="flex items-center gap-3 mt-4 mb-2">
+   650	                  <div class="w-5 h-5 rounded-full flex items-center justify-center flex-shrink-0 bg-primary">
+   651	                    <svg class="w-3 h-3 text-white" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="8" width="18" height="4" rx="1"/><path d="M12 8v13"/><path d="M19 12v7a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2v-7"/><path d="M7.5 8a2.5 2.5 0 0 1 0-5A4.8 8 0 0 1 12 8a4.8 8 0 0 1 4.5-5 2.5 2.5 0 0 1 0 5"/></svg>
+   652	                  </div>
+   653	                  <span class="text-sm font-bold text-primary">Bônus: 50 Artes Profissões</span>
+   654	                </div>
+   655	
+   656	                <div class="flex items-center gap-3 mt-4 mb-2">
+   657	                  <div class="w-5 h-5 rounded-full flex items-center justify-center flex-shrink-0 bg-primary">
+   658	                    <svg class="w-3 h-3 text-white" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="8" width="18" height="4" rx="1"/><path d="M12 8v13"/><path d="M19 12v7a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2v-7"/><path d="M7.5 8a2.5 2.5 0 0 1 0-5A4.8 8 0 0 1 12 8a4.8 8 0 0 1 4.5-5 2.5 2.5 0 0 1 0 5"/></svg>
+   659	                  </div>
+   660	                  <span class="text-sm font-bold text-primary">Bônus: Como Criar Suas Próprias Artes com ChatGPT</span>
+   661	                </div>
+   662	              </div>
+   663	
+   664	              <button class="w-full text-sm md:text-base py-5 md:py-6 rounded-xl font-bold bg-primary text-white hover:bg-primary-dark transition-all animate-pulse-slow shadow-green-lg" id="complete-plan-btn">
+   665	                QUERO O PACOTE COMPLETO 🎨
+   666	              </button>
+   667	
+   668	              <div class="flex items-center justify-center gap-1.5 mt-2 text-muted-foreground">
+   669	                <svg class="w-3 h-3" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="18" height="11" x="3" y="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+   670	                <span class="text-[10px]">Ambiente 100% seguro</span>
+   671	              </div>
+   672	            </div>
+   673	          </div>
+   674	        </div>
+   675	      </section>
+   676	
+   677	      <div class="w-full h-px bg-gradient-to-r from-transparent via-primary/30 to-transparent"></div>
+   678	
+   679	      <!-- Seção de Garantia de 30 Dias -->
+   680	      <section class="py-8 md:py-12 bg-background">
+   681	        <div class="container max-w-xl mx-auto px-4">
+   682	          <div class="glass-card-elevated rounded-3xl p-8 md:p-10 text-center border-2 border-primary shadow-elevated">
+   683	            <img class="mx-auto mb-5 object-contain w-40 h-40 md:w-48 md:h-48" src="https://i.ibb.co/BVWZRcyQ/58c4396a-a066-49c2-91d1-4121b30e8e3c.png" alt="Selo de garantia de 30 dias" border="0" loading="lazy" decoding="async">
+   684	            <h3 class="font-display font-extrabold text-foreground mb-4 text-2xl md:text-3xl">Teste as artes à vontade por 30 dias!</h3>
+   685	            <p class="text-muted-foreground mb-4 leading-relaxed text-base md:text-lg">
+   686	              Baixe as artes e comece a produzir. Se em 30 dias você não gostar ou achar que as artes não ajudam sua produção de bottons e ímãs, devolvemos 100% do seu dinheiro.
+   687	            </p>
+   688	            <p class="text-foreground font-semibold text-base">Sem perguntas. Sem burocracia. Sem letras miúdas.</p>
+   689	          </div>
+   690	        </div>
+   691	      </section>
+   692	
+   693	      <!-- Seção de Depoimentos -->
+   694	      <section class="py-8 md:py-12 bg-background">
+   695	        <div class="container max-w-5xl mx-auto px-4">
+   696	          <div class="text-center mb-8">
+   697	            <span class="inline-block bg-primary/10 text-primary text-sm font-bold px-4 py-1.5 rounded-full mb-4">
+   698	              +1.372 produtores felizes
+   699	            </span>
+   700	            <h2 class="text-2xl md:text-3xl font-bold text-foreground text-center">
+   701	              Veja o que nossos clientes <span class="text-gradient-purple">estão dizendo</span>
+   702	            </h2>
+   703	          </div>
+   704	
+   705	          <div class="columns-1 sm:columns-2 lg:columns-3 gap-5 [column-fill:_balance] max-w-4xl mx-auto">
+   706	            <!-- Depoimento 1 -->
+   707	            <div class="break-inside-avoid mb-5">
+   708	              <div class="bg-card border border-border rounded-xl p-6 shadow-md hover:shadow-elevated transition-shadow">
+   709	                <div class="flex gap-1 mb-4">
+   710	                  <svg class="w-5 h-5 fill-yellow-400 text-yellow-400" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z"/></svg>
+   711	                  <svg class="w-5 h-5 fill-yellow-400 text-yellow-400" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z"/></svg>
+   712	                  <svg class="w-5 h-5 fill-yellow-400 text-yellow-400" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z"/></svg>
+   713	                  <svg class="w-5 h-5 fill-yellow-400 text-yellow-400" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z"/></svg>
+   714	                  <svg class="w-5 h-5 fill-yellow-400 text-yellow-400" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z"/></svg>
+   715	                </div>
+   716	                <p class="text-foreground mb-4 italic">"Comprei a máquina de bottons e fiquei travada na hora de criar as artes, perdia horas no Canva e nunca ficava bom. Com esse pacote, eu só arrasto e solto. Recuperei meu investimento logo na primeira encomenda de lembrancinhas de igreja!"</p>
+   717	                <div class="flex items-center gap-3 pt-4 border-t border-border">
+   718	                  <div class="w-12 h-12 rounded-full bg-muted flex items-center justify-center overflow-hidden flex-shrink-0">
+   719	                    <span class="text-primary font-bold text-lg">P</span>
+   720	                  </div>
+   721	                  <div>
+   722	                    <p class="font-bold text-foreground">Patrícia M.</p>
+   723	                    <p class="text-muted-foreground text-sm font-normal">Artesã, SP</p>
+   724	                  </div>
+   725	                </div>
+   726	              </div>
+   727	            </div>
+   728	
+   729	            <!-- Depoimento 2 -->
+   730	            <div class="break-inside-avoid mb-5">
+   731	              <div class="bg-card border border-border rounded-xl p-6 shadow-md hover:shadow-elevated transition-shadow">
+   732	                <div class="flex gap-1 mb-4">
+   733	                  <svg class="w-5 h-5 fill-yellow-400 text-yellow-400" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z"/></svg>
+   734	                  <svg class="w-5 h-5 fill-yellow-400 text-yellow-400" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z"/></svg>
+   735	                  <svg class="w-5 h-5 fill-yellow-400 text-yellow-400" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z"/></svg>
+   736	                  <svg class="w-5 h-5 fill-yellow-400 text-yellow-400" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z"/></svg>
+   737	                  <svg class="w-5 h-5 fill-yellow-400 text-yellow-400" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z"/></svg>
+   738	                </div>
+   739	                <p class="text-foreground mb-4 italic">"O nível de profissionalismo das artes é surreal. Eu vendia bottons básicos por R$ 3 e agora consigo vender kits temáticos por um valor bem melhor. As artes do pacote de profissões e o bônus nerd são os mais pedidos por aqui."</p>
+   740	                <div class="flex items-center gap-3 pt-4 border-t border-border">
+   741	                  <div class="w-12 h-12 rounded-full bg-muted flex items-center justify-center overflow-hidden flex-shrink-0">
+   742	                    <span class="text-primary font-bold text-lg">C</span>
+   743	                  </div>
+   744	                  <div>
+   745	                    <p class="font-bold text-foreground">Carla R.</p>
+   746	                    <p class="text-muted-foreground text-sm font-normal">Dona de Gráfica Rápida, MG</p>
+   747	                  </div>
+   748	                </div>
+   749	              </div>
+   750	            </div>
+   751	
+   752	            <!-- Depoimento 3 -->
+   753	            <div class="break-inside-avoid mb-5">
+   754	              <div class="bg-card border border-border rounded-xl p-6 shadow-md hover:shadow-elevated transition-shadow">
+   755	                <div class="flex gap-1 mb-4">
+   756	                  <svg class="w-5 h-5 fill-yellow-400 text-yellow-400" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z"/></svg>
+   757	                  <svg class="w-5 h-5 fill-yellow-400 text-yellow-400" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z"/></svg>
+   758	                  <svg class="w-5 h-5 fill-yellow-400 text-yellow-400" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z"/></svg>
+   759	                  <svg class="w-5 h-5 fill-yellow-400 text-yellow-400" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z"/></svg>
+   760	                  <svg class="w-5 h-5 fill-yellow-400 text-yellow-400" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z"/></svg>
+   761	                </div>
+   762	                <p class="text-foreground mb-4 italic">"O mais legal é que já vem tudo pronto no tamanho certo de 3,2cm que é o que eu mais uso. Eu só imprimo e corto. Acabou a dor de cabeça de ficar tentando acertar o diâmetro da imagem. Vale cada centavo!"</p>
+   763	                <div class="flex items-center gap-3 pt-4 border-t border-border">
+   764	                  <div class="w-12 h-12 rounded-full bg-muted flex items-center justify-center overflow-hidden flex-shrink-0">
+   765	                    <span class="text-primary font-bold text-lg">A</span>
+   766	                  </div>
+   767	                  <div>
+   768	                    <p class="font-bold text-foreground">Aline F.</p>
+   769	                    <p class="text-muted-foreground text-sm font-normal">Designer de brindes, RS</p>
+   770	                  </div>
+   771	                </div>
+   772	              </div>
+   773	            </div>
+   774	          </div>
+   775	        </div>
+   776	      </section>
+   777	
+   778	      <!-- Perguntas Frequentes (FAQ) -->
+   779	      <section class="py-8 md:py-12 bg-background">
+   780	        <div class="container max-w-2xl mx-auto px-4">
+   781	          <h2 class="font-display text-2xl md:text-4xl font-bold text-foreground text-center mb-10">
+   782	            Ainda tem <span class="text-gradient-primary">alguma dúvida?</span>
+   783	          </h2>
+   784	          
+   785	          <div class="space-y-3">
+   786	            <!-- Item FAQ 1 -->
+   787	            <div class="glass-card-elevated rounded-2xl px-5 border-0 faq-item">
+   788	              <button class="text-left font-semibold text-foreground hover:text-primary hover:no-underline py-5 text-base w-full flex items-center justify-between faq-trigger">
+   789	                <span>Como recebo o acesso ao material?</span>
+   790	                <svg class="h-4 w-4 shrink-0 text-muted-foreground transition-transform duration-200 faq-chevron" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg>
+   791	              </button>
+   792	              <div class="faq-content">
+   793	                <p class="text-muted-foreground pb-5 text-base leading-relaxed faq-answer">O acesso é enviado por e-mail imediatamente após a confirmação do pagamento. Você receberá um link seguro para fazer o download ou acessar o Canva.</p>
+   794	              </div>
+   795	            </div>
+   796	
+   797	            <!-- Item FAQ 2 -->
+   798	            <div class="glass-card-elevated rounded-2xl px-5 border-0 faq-item">
+   799	              <button class="text-left font-semibold text-foreground hover:text-primary hover:no-underline py-5 text-base w-full flex items-center justify-between faq-trigger">
+   800	                <span>Preciso ter conta paga no Canva para editar?</span>
+   801	                <svg class="h-4 w-4 shrink-0 text-muted-foreground transition-transform duration-200 faq-chevron" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg>
+   802	              </button>
+   803	              <div class="faq-content">
+   804	                <p class="text-muted-foreground pb-5 text-base leading-relaxed faq-answer">Não! Todas as artes são 100% editáveis no Canva Grátis. Você pode alterar cores, fontes e adicionar elementos sem gastar nada a mais.</p>
+   805	              </div>
+   806	            </div>
+   807	
+   808	            <!-- Item FAQ 3 -->
+   809	            <div class="glass-card-elevated rounded-2xl px-5 border-0 faq-item">
+   810	              <button class="text-left font-semibold text-foreground hover:text-primary hover:no-underline py-5 text-base w-full flex items-center justify-between faq-trigger">
+   811	                <span>Quais temas estão incluídos nas artes?</span>
+   812	                <svg class="h-4 w-4 shrink-0 text-muted-foreground transition-transform duration-200 faq-chevron" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg>
+   813	              </button>
+   814	              <div class="faq-content">
+   815	                <p class="text-muted-foreground pb-5 text-base leading-relaxed faq-answer">O pacote inclui os temas que mais vendem: animes, filmes, séries, música, pets, datas comemorativas, profissões, times de futebol, frases motivacionais e muito mais.</p>
+   816	              </div>
+   817	            </div>
+   818	
+   819	            <!-- Item FAQ 4 -->
+   820	            <div class="glass-card-elevated rounded-2xl px-5 border-0 faq-item">
+   821	              <button class="text-left font-semibold text-foreground hover:text-primary hover:no-underline py-5 text-base w-full flex items-center justify-between faq-trigger">
+   822	                <span>Tenho direito a futuras atualizações?</span>
+   823	                <svg class="h-4 w-4 shrink-0 text-muted-foreground transition-transform duration-200 faq-chevron" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg>
+   824	              </button>
+   825	              <div class="faq-content">
+   826	                <p class="text-muted-foreground pb-5 text-base leading-relaxed faq-answer">Sim! Ao escolher o Pacote Completo, você recebe atualizações mensais de novas artes para sempre sem pagar taxas adicionais.</p>
+   827	              </div>
+   828	            </div>
+   829	          </div>
+   830	        </div>
+   831	      </section>
+   832	
+   833	      <!-- CTA de Rodapé -->
+   834	      <section class="py-10 bg-section-light">
+   835	        <div class="container max-w-xl text-center mx-auto px-4">
+   836	          <button class="inline-flex items-center justify-center gap-2 rounded-xl font-bold ring-offset-background transition-all focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50 [&_svg]:pointer-events-none [&_svg]:size-4 [&_svg]:shrink-0 text-center bg-primary text-white shadow-green-lg hover:scale-[1.02] active:scale-[0.98] uppercase tracking-wide w-full sm:w-auto text-lg sm:text-xl md:text-2xl px-5 sm:px-8 md:px-12 py-6 md:py-7 animate-pulse-slow leading-tight scroll-trigger" data-target="oferta">
+   837	            Quero garantir a promoção
+   838	          </button>
+   839	        </div>
+   840	      </section>
+   841	
+   842	    </main>
+   843	
+   844	    <!-- Footer -->
+   845	    <footer class="bg-muted/50 border-t border-border py-8 px-4 select-none">
+   846	      <div class="max-w-4xl mx-auto text-center text-muted-foreground text-xs space-y-3">
+   847	        <p class="text-sm font-semibold">© 2026 - Todos os direitos reservados.</p>
+   848	      </div>
+   849	    </footer>
+   850	
+   851	    <!-- Modal de Upsell (Oferta do Plano Completo por R$ 19,90) -->
+   852	    <div class="fixed inset-0 z-50 bg-black/80 hidden" id="upsell-modal">
+   853	      <div class="fixed left-[50%] top-[50%] z-50 grid w-full max-w-sm translate-x-[-50%] translate-y-[-50%] gap-4 border bg-background p-6 shadow-lg rounded-2xl border-border">
+   854	        
+   855	        <button class="absolute right-4 top-4 rounded-sm opacity-70 transition-opacity hover:opacity-100 focus:outline-none" id="modal-close-btn">
+   856	          <svg class="h-4 w-4" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
+   857	          <span class="sr-only">Close</span>
+   858	        </button>
+   859	
+   860	        <div class="text-center space-y-4">
+   861	          <h2 class="font-display text-xl md:text-2xl font-bold text-foreground leading-tight">
+   862	            Leve o <span class="text-primary">Pacote Completo</span> com todos os bônus por apenas
+   863	          </h2>
+   864	          
+   865	          <div class="flex items-baseline justify-center gap-1">
+   866	            <span class="text-muted-foreground text-lg">R$</span>
+   867	            <span class="text-6xl font-bold text-primary">19<span class="text-4xl text-primary">,90</span></span>
+   868	            
+   869	          </div>
+   870	
+   871	          <p class="text-sm text-muted-foreground">
+   872	            <span class="line-through">de R$ 179</span> · pagamento único
+   873	          </p>
+   874	
+   875	          <button class="inline-flex items-center justify-center gap-2 rounded-xl text-sm font-bold bg-primary text-white shadow-green-lg hover:scale-[1.02] active:scale-[0.98] uppercase tracking-wide h-12 px-8 w-full text-sm md:text-base py-5 font-bold" id="upsell-accept-btn">
+   876	            QUERO O PACOTE COMPLETO POR R$ 19,90
+   877	          </button>
+   878	          
+   879	          <button class="text-xs text-muted-foreground hover:text-foreground underline underline-offset-2 transition-colors block mx-auto bg-transparent border-0 cursor-pointer" id="upsell-decline-btn">
+   880	            Não, prefiro continuar só com o Essencial
+   881	          </button>
+   882	        </div>
+   883	
+   884	      </div>
+   885	    </div>
+   886	
+   887	    <!-- Script de Lógica Principal -->
+   888	    <script>
+   889	      document.addEventListener('DOMContentLoaded', () => {
+   890	        
+   891	        // 1. Data Atual Dinâmica no Cabeçalho
+   892	        const dateSpan = document.getElementById('current-date');
+   893	        if (dateSpan) {
+   894	          const today = new Date();
+   895	          const day = String(today.getDate()).padStart(2, '0');
+   896	          const month = String(today.getMonth() + 1).padStart(2, '0');
+   897	          const year = today.getFullYear();
+   898	          dateSpan.textContent = `${day}/${month}/${year}`;
+   899	        }
+   900	
+   901	        // 2. Rolagem de Links Internos
+   902	        const scrollTriggers = document.querySelectorAll('.scroll-trigger');
+   903	        scrollTriggers.forEach(trigger => {
+   904	          trigger.addEventListener('click', () => {
+   905	            const targetId = trigger.getAttribute('data-target');
+   906	            const targetElement = document.getElementById(targetId);
+   907	            if (targetElement) {
+   908	              targetElement.scrollIntoView({ behavior: 'smooth' });
+   909	            }
+   910	          });
+   911	        });
+   912	
+   913	        // 3. Controle de Vídeo Customizado
+   914	        const video = document.getElementById('vsl-video');
+   915	        const overlay = document.getElementById('video-overlay');
+   916	        const loader = document.getElementById('video-loader');
+   917	        const soundBtn = document.getElementById('video-sound-btn');
+   918	        const soundOff = soundBtn ? soundBtn.querySelector('.sound-off-content') : null;
+   919	        const soundOn = soundBtn ? soundBtn.querySelector('.sound-on-content') : null;
+   920	        const progressContainer = document.getElementById('video-progress-container');
+   921	        const progressBar = document.getElementById('video-progress-bar');
+   922	        
+   923	        let progressFrame;
+   924	
+   925	        if (overlay && video) {
+   926	          overlay.addEventListener('click', () => {
+   927	            overlay.classList.add('hidden');
+   928	            if (soundBtn) soundBtn.classList.remove('hidden');
+   929	            if (progressContainer) progressContainer.classList.remove('hidden');
+   930	            if (loader) loader.classList.remove('hidden');
+   931	            video.muted = false;
+   932	            
+   933	            video.play().then(() => {
+   934	              if (loader) loader.classList.add('hidden');
+   935	              if (soundOff) soundOff.classList.add('hidden');
+   936	              if (soundOn) soundOn.classList.remove('hidden');
+   937	              startProgressBar();
+   938	            }).catch(err => {
+   939	              console.log('Autoplay bloqueado com som, iniciando mudo:', err);
+   940	              video.muted = true;
+   941	              if (soundOff) soundOff.classList.remove('hidden');
+   942	              if (soundOn) soundOn.classList.add('hidden');
+   943	              
+   944	              video.play().then(() => {
+   945	                if (loader) loader.classList.add('hidden');
+   946	                startProgressBar();
+   947	              });
+   948	            });
+   949	          });
+   950	        }
+   951	
+   952	        if (soundBtn && video) {
+   953	          soundBtn.addEventListener('click', () => {
+   954	            video.muted = !video.muted;
+   955	            if (video.muted) {
+   956	              soundOn.classList.add('hidden');
+   957	              soundOff.classList.remove('hidden');
+   958	            } else {
+   959	              soundOff.classList.add('hidden');
+   960	              soundOn.classList.remove('hidden');
+   961	            }
+   962	          });
+   963	        }
+   964	
+   965	        if (video) {
+   966	          video.addEventListener('waiting', () => {
+   967	            if (loader) loader.classList.remove('hidden');
+   968	          });
+   969	          video.addEventListener('playing', () => {
+   970	            if (loader) loader.classList.add('hidden');
+   971	          });
+   972	          video.addEventListener('ended', () => {
+   973	            if (overlay) overlay.classList.remove('hidden');
+   974	            if (soundBtn) soundBtn.classList.add('hidden');
+   975	            if (progressContainer) progressContainer.classList.add('hidden');
+   976	            if (progressBar) progressBar.style.transform = 'scaleX(0)';
+   977	            cancelAnimationFrame(progressFrame);
+   978	          });
+   979	        }
+   980	
+   981	        function startProgressBar() {
+   982	          function updateProgress() {
+   983	            if (video && !video.paused) {
+   984	              const percentage = (video.currentTime / video.duration);
+   985	              if (progressBar) {
+   986	                progressBar.style.transform = `scaleX(${Math.min(percentage, 1)})`;
+   987	              }
+   988	            }
+   989	            progressFrame = requestAnimationFrame(updateProgress);
+   990	          }
+   991	          updateProgress();
+   992	        }
+   993	
+   994	        // 4. Contador de Tempo Regressivo (07:00 minutos)
+   995	        const timerDisplay = document.getElementById('countdown-display');
+   996	        let timeRemaining = 7 * 60;
+   997	
+   998	        function updateTimer() {
+   999	          if (!timerDisplay) return;
+  1000	          const minutes = Math.floor(timeRemaining / 60);
+  1001	          const seconds = timeRemaining % 60;
+  1002	          timerDisplay.textContent = `${String(minutes).padStart(2, '0')}:${String(seconds).padStart(2, '0')}`;
+  1003	          if (timeRemaining <= 0) {
+  1004	            timeRemaining = 7 * 60;
+  1005	          } else {
+  1006	            timeRemaining--;
+  1007	          }
+  1008	        }
+  1009	        setInterval(updateTimer, 1000);
+  1010	        updateTimer();
+  1011	
+  1012	        // 5. Carrossel de Amostras das Artes
+  1013	        const slidesContainer = document.querySelector('.carousel-slides');
+  1014	        const btnPrev = document.querySelector('.carousel-btn-left');
+  1015	        const btnNext = document.querySelector('.carousel-btn-right');
+  1016	        
+  1017	        let currentSlide = 0;
+  1018	        const slides = document.querySelectorAll('.carousel-slide');
+  1019	        const totalSlides = slides.length;
+  1020	
+  1021	        if (slidesContainer && totalSlides > 0) {
+  1022	          function updateCarousel() {
+  1023	            slidesContainer.style.transform = `translateX(-${currentSlide * 100}%)`;
+  1024	          }
+  1025	          function nextSlide() {
+  1026	            currentSlide = (currentSlide + 1) % totalSlides;
+  1027	            updateCarousel();
+  1028	          }
+  1029	          function prevSlide() {
+  1030	            currentSlide = (currentSlide - 1 + totalSlides) % totalSlides;
+  1031	            updateCarousel();
+  1032	          }
+  1033	          if (btnNext) btnNext.addEventListener('click', nextSlide);
+  1034	          if (btnPrev) btnPrev.addEventListener('click', prevSlide);
+  1035	        }
+  1036	
+  1037	        // 6. Accordion das Perguntas Frequentes (FAQ)
+  1038	        const faqItems = document.querySelectorAll('.faq-item');
+  1039	        faqItems.forEach(item => {
+  1040	          const trigger = item.querySelector('.faq-trigger');
+  1041	          const content = item.querySelector('.faq-content');
+  1042	          
+  1043	          if (trigger && content) {
+  1044	            item.setAttribute('data-state', 'closed');
+  1045	            trigger.setAttribute('data-state', 'closed');
+  1046	            content.setAttribute('data-state', 'closed');
+  1047	            content.style.maxHeight = '0px';
+  1048	
+  1049	            trigger.addEventListener('click', () => {
+  1050	              const isOpen = item.getAttribute('data-state') === 'open';
+  1051	              
+  1052	              faqItems.forEach(i => {
+  1053	                i.setAttribute('data-state', 'closed');
+  1054	                const t = i.querySelector('.faq-trigger');
+  1055	                const c = i.querySelector('.faq-content');
+  1056	                if (t) t.setAttribute('data-state', 'closed');
+  1057	                if (c) {
+  1058	                  c.setAttribute('data-state', 'closed');
+  1059	                  c.style.maxHeight = '0px';
+  1060	                  c.style.paddingBottom = '0px';
+  1061	                }
+  1062	              });
+  1063	              
+  1064	              if (!isOpen) {
+  1065	                item.setAttribute('data-state', 'open');
+  1066	                trigger.setAttribute('data-state', 'open');
+  1067	                content.setAttribute('data-state', 'open');
+  1068	                content.style.maxHeight = `${content.scrollHeight}px`;
+  1069	                content.style.paddingBottom = '1.25rem';
+  1070	              }
+  1071	            });
+  1072	          }
+  1073	        });
+  1074	
+  1075	        // 7. Fluxo de Checkout & Pop-up de Upsell (R$ 19)
+  1076	        const basicPlanBtn = document.getElementById('basic-plan-btn');
+  1077	        const completePlanBtn = document.getElementById('complete-plan-btn');
+  1078	        const upsellModal = document.getElementById('upsell-modal');
+  1079	        const modalContent = upsellModal ? upsellModal.querySelector('div') : null;
+  1080	        const modalCloseBtn = document.getElementById('modal-close-btn');
+  1081	        const upsellAcceptBtn = document.getElementById('upsell-accept-btn');
+  1082	        const upsellDeclineBtn = document.getElementById('upsell-decline-btn');
+  1083	
+  1084	        // Links de Checkout da ggcheckout
+  1085	        const basicCheckoutUrl = 'https://ggcheckout.app/checkout/v5/hP4KHlfuZ0PReMGM5Ets';
+  1086	        const completeCheckoutUrl = 'https://ggcheckout.app/checkout/v5/IUteR2HzxCUL9WTTbVCa';
+  1087	        // Caso queira configurar um checkout específico de R$ 19 para o pop-up, altere este link abaixo:
+  1088	        const upsellCheckoutUrl = 'https://ggcheckout.app/checkout/v5/NbBS5H7FyEpG2X7D9t2v'; 
+  1089	
+  1090	        function openUpsellModal() {
+  1091	          if (!upsellModal) return;
+  1092	          upsellModal.classList.remove('hidden');
+  1093	          upsellModal.setAttribute('data-state', 'open');
+  1094	          if (modalContent) modalContent.setAttribute('data-state', 'open');
+  1095	        }
+  1096	
+  1097	        function closeUpsellModal(callback) {
+  1098	          if (!upsellModal) return;
+  1099	          upsellModal.setAttribute('data-state', 'closed');
+  1100	          if (modalContent) modalContent.setAttribute('data-state', 'closed');
+  1101	          
+  1102	          setTimeout(() => {
+  1103	            upsellModal.classList.add('hidden');
+  1104	            if (callback) callback();
+  1105	          }, 200);
+  1106	        }
+  1107	
+  1108	        if (basicPlanBtn) {
+  1109	          basicPlanBtn.addEventListener('click', (e) => {
+  1110	            e.preventDefault();
+  1111	            openUpsellModal();
+  1112	          });
+  1113	        }
+  1114	
+  1115	        if (modalCloseBtn) {
+  1116	          modalCloseBtn.addEventListener('click', () => {
+  1117	            closeUpsellModal();
+  1118	          });
+  1119	        }
+  1120	
+  1121	        if (upsellModal) {
+  1122	          upsellModal.addEventListener('click', (e) => {
+  1123	            if (e.target === upsellModal) {
+  1124	              closeUpsellModal();
+  1125	            }
+  1126	          });
+  1127	        }
+  1128	
+  1129	        if (completePlanBtn) {
+  1130	          completePlanBtn.addEventListener('click', () => {
+  1131	            window.location.href = completeCheckoutUrl;
+  1132	          });
+  1133	        }
+  1134	
+  1135	        if (upsellAcceptBtn) {
+  1136	          upsellAcceptBtn.addEventListener('click', () => {
+  1137	            window.location.href = upsellCheckoutUrl;
+  1138	          });
+  1139	        }
+  1140	
+  1141	        if (upsellDeclineBtn) {
+  1142	          upsellDeclineBtn.addEventListener('click', () => {
+  1143	            window.location.href = basicCheckoutUrl;
+  1144	          });
+  1145	        }
+  1146	      });
+  1147	    </script>
+  1148	  </body>
+  1149	</html>

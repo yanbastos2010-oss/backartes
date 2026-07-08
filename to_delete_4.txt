@@ -1,0 +1,42 @@
+      <!-- CTA de Rodapé -->
+      <section class="py-10 bg-section-light">
+        <div class="container max-w-xl text-center mx-auto px-4">
+          <button class="inline-flex items-center justify-center gap-2 rounded-xl font-bold ring-offset-background transition-all focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50 [&_svg]:pointer-events-none [&_svg]:size-4 [&_svg]:shrink-0 text-center bg-primary text-white shadow-green-lg hover:scale-[1.02] active:scale-[0.98] uppercase tracking-wide w-full sm:w-auto text-lg sm:text-xl md:text-2xl px-5 sm:px-8 md:px-12 py-6 md:py-7 animate-pulse-slow leading-tight scroll-trigger" data-target="oferta">
+            Quero garantir a promoção
+          </button>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-muted/50 border-t border-border py-8 px-4 select-none">
+      <div class="max-w-4xl mx-auto text-center text-muted-foreground text-xs space-y-3">
+        <p class="text-sm font-semibold">© 2026 - Todos os direitos reservados.</p>
+      </div>
+    </footer>
+
+    <!-- Modal de Upsell (Oferta do Plano Completo por R$ 19,90) -->
+    <div class="fixed inset-0 z-50 bg-black/80 hidden" id="upsell-modal">
+      <div class="fixed left-[50%] top-[50%] z-50 grid w-full max-w-sm translate-x-[-50%] translate-y-[-50%] gap-4 border bg-background p-6 shadow-lg rounded-2xl border-border">
+        
+        <button class="absolute right-4 top-4 rounded-sm opacity-70 transition-opacity hover:opacity-100 focus:outline-none" id="modal-close-btn">
+          <svg class="h-4 w-4" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
+          <span class="sr-only">Close</span>
+        </button>
+
+        <div class="text-center space-y-4">
+          <h2 class="font-display text-xl md:text-2xl font-bold text-foreground leading-tight">
+            Leve o <span class="text-primary">Pacote Completo</span> com todos os bônus por apenas
+          </h2>
+          
+          <div class="flex items-baseline justify-center gap-1">
+            <span class="text-muted-foreground text-lg">R$</span>
+            <span class="text-6xl font-bold text-primary">19<span class="text-4xl text-primary">,90</span></span>
+            
+          </div>
+
+          <p class="text-sm text-muted-foreground">
+            <span class="line-through">de R$ 179</span> · pagamento único
+          </p>
+
